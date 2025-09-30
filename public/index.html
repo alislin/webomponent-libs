@@ -1,0 +1,46 @@
+<!--
+ * @Author: Lin Ya
+ * @Date: 2025-09-30 08:33:07
+ * @LastEditors: Lin Ya
+ * @LastEditTime: 2025-09-30 11:11:24
+ * @Description: 组件测试页
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>WebComponentLibs Demo</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+    }
+
+    number-view,
+    data-exporter {
+      display: block;
+      margin-bottom: 2rem;
+      border: 1px solid #ccc;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- <h1>Web Components 示例</h1> -->
+
+  <!-- 使用你定义的组件标签 -->
+  <number-view value="123"></number-view>
+  <data-exporter btn-text="导出"></data-exporter>
+
+  <!-- <script src="https://unpkg.com/vue@3"></script> -->
+  <!-- <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> -->
+  <!-- 加载构建后的组件库 -->
+  <script type="module" src="./webcomponent-libs.es.js"></script>
+  <!-- <script src="./webcomponent-libs.iife.js"></script> -->
+  <!-- <script src="./webcomponent-libs.umd.js"></script> -->
+</body>
+
+</html>

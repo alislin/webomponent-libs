@@ -1,0 +1,31 @@
+{
+  "name": "webcomponent-libs",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.21",
+    "vuedraggable": "^2.24.3",
+    "xlsx": "^0.18.5",
+    "zc-js-utils": "^1.4.27"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.18",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "sass": "^1.93.2",
+    "typescript": "~5.8.3",
+    "vite": "npm:rolldown-vite@7.1.12",
+    "vite-plugin-css-injected-by-js": "^3.5.2",
+    "vue-loader": "^17.4.2",
+    "vue-tsc": "^3.0.7"
+  },
+  "overrides": {
+    "vite": "npm:rolldown-vite@7.1.12"
+  }
+}
