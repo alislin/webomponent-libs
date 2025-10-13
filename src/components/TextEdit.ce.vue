@@ -2,13 +2,13 @@
  * @Author: Lin Ya
  * @Date: 2022-07-11 20:38:28
  * @LastEditors: Lin Ya
- * @LastEditTime: 2025-09-30 09:32:21
+ * @LastEditTime: 2025-10-13 09:11:56
  * @Description: 文本编辑
 -->
 <template>
     <div class="edit-root">
         <div class="edit-content" v-if="!editFlag">
-            <EditOutlined v-if="canEdit" @click="showEdit" :style="{ fontSize: '20px', color: '#08c' }" />
+            <EditOutlined v-if="canEdit" @click="showEdit" :style="{ color: '#08c',marginRight: '5px'}" />
             <slot></slot>
         </div>
         <div v-if="editFlag">
@@ -33,6 +33,7 @@
 .edit-content {
     // position: relative;
     display: flex;
+    align-items: center;
 }
 
 .edit-mask {
@@ -41,13 +42,13 @@
     right: 0;
     bottom: 0;
     left: 0;
-    // z-index: 900;
+    z-index: 1000;
     height: 100%;
     background-color: #00000073;
 }
 
 .edit-wrap {
-    z-index: 990;
+    z-index: 1010;
     display: flex;
     justify-content: start;
     // position:absolute;

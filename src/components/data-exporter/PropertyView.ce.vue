@@ -2,7 +2,7 @@
  * @Author: Lin Ya
  * @Date: 2024-03-26 17:34:16
  * @LastEditors: Lin Ya
- * @LastEditTime: 2025-09-30 10:29:48
+ * @LastEditTime: 2025-10-13 08:44:52
  * @Description: 对象属性查看
 -->
 <template>
@@ -48,6 +48,7 @@
 <script setup lang='ts'>
 import { onMounted, ref, watch } from 'vue';
 import type { PropertyItem } from './PropertyItem';
+import PropertyView from './PropertyView.ce.vue';
 
 const props = defineProps<{
     value: any;
